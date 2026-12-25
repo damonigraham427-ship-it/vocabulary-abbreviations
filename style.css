@@ -69,3 +69,18 @@ details.emt-step summary { cursor: pointer; font-weight: 600; }
 #prefix-practice .prefix-row h4 { margin:.25rem 0; }
 #prefix-practice textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
 #prefix-practice [hidden] { display:none; }
+
+#abbreviation-practice .abbreviation-buttons { display:flex; flex-wrap:wrap; gap:.45rem; align-items:center; margin:.45rem 0; }
+#abbreviation-practice button { font:inherit; padding:.3rem .65rem; border:1px solid #cbd5e1; border-radius:.45rem; color:#172554; background:#f8fafc; cursor:pointer; }
+#abbreviation-practice button:focus-visible { outline:2px solid #1d4ed8; outline-offset:2px; }
+#abbreviation-practice .abbreviation-choice { display:block; width:100%; text-align:left; margin:.45rem 0; }
+#abbreviation-practice .abbreviation-choice:disabled { opacity:1; cursor:default; }
+#abbreviation-practice .abbreviation-right { background:#dcfce7; border-color:#15803d; }
+#abbreviation-practice .abbreviation-wrong { background:#fee2e2; border-color:#b91c1c; }
+#abbreviation-practice .abbreviation-review { border-top:1px solid #dbe3ed; padding:.5rem 0; }
+#abbreviation-practice .abbreviation-status { font-weight:700; }
+#abbreviation-practice .abbreviation-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 .75rem; padding:.25rem 0; border-bottom:1px solid #dbe3ed; }
+#abbreviation-practice .abbreviation-row h4 { margin:.25rem 0; }
+#abbreviation-practice textarea { box-sizing:border-box; display:block; width:100%; min-height:5rem; font:inherit; }
+#abbreviation-practice [hidden] { display:none; }
+#abbreviation-practice .abbreviation-check { margin-top:.45rem; }
